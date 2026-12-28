@@ -1,0 +1,6 @@
+Akalira-0.1-Hydro
+Copyright 2026 Akalira AI contributors.
+
+This release contains an independently fine-tuned GGUF LoRA adapter and original training/evaluation materials. It requires the Apache-2.0 licensed Qwen/Qwen3.5-35B-A3B base model, quantized by bartowski as Qwen_Qwen3.5-35B-A3B-Q4_K_M.gguf.
+Training and evaluation used QVAC Fabric, a fork of llama.cpp, at commit 6b83d2277393ac288dedeaabbef0d143a05cffbf.
+The base model and runtime are not included.

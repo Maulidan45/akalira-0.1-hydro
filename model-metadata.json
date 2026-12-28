@@ -1,0 +1,21 @@
+{
+  "name": "akalira-0.1-hydro",
+  "format": "GGUF LoRA adapter",
+  "base_model": "Qwen/Qwen3.5-35B-A3B",
+  "base_quant_repo": "bartowski/Qwen_Qwen3.5-35B-A3B-GGUF",
+  "base_quant_filename": "Qwen_Qwen3.5-35B-A3B-Q4_K_M.gguf",
+  "base_sha256": "2f2df1e8b2e92b642c1850ea1734b341cc8ca5098c42cc0a8b8c436a8d4751ab",
+  "base_quantization": "Q4_K_M",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "training_context": 512,
+  "runtime_revision": "6b83d2277393ac288dedeaabbef0d143a05cffbf",
+  "evaluation_context": 4096,
+  "extended_context_startup_only": 400128,
+  "license": "Apache-2.0",
+  "adapter_parameters": 1720320,
+  "adapter_tensors": 80,
+  "adapter_size_bytes": 6886976,
+  "adapter_sha256": "7dc5d866093b5eee7867077a9ca82ebfd399ecb57d72938911a5856970ed0320",
+  "adapter_dtype": "float32"
+}

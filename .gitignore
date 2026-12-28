@@ -1,0 +1,10 @@
+/models/
+/runs/
+/build/
+*.part
+*.log
+.env
+.env.*
+*.key
+id_ed25519
+Qwen*Q4_K_M.gguf
